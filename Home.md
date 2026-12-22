@@ -1,5 +1,4 @@
-<img width="1880" height="793" alt="rottitle" src="https://github.com/user-attachments/assets/d00cdd8a-9a66-4a0c-bfd4-958617a6f4cc" />
-
+<a href="https://modrinth.com/mod/rot"><img src="https://github.com/user-attachments/assets/213a5199-2b9a-4f6d-9105-6ec5065f6fc8"></a>
 
 Welcome to the TheRot wiki!
 

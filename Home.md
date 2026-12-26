@@ -1,4 +1,4 @@
-<a href="https://modrinth.com/mod/rot"><img src="https://github.com/user-attachments/assets/751ea406-5bfb-4e38-b93c-d2d9d4272fe9"></a>
+<a><img src="https://github.com/user-attachments/assets/af6b36a2-8b01-472f-8a0d-1259a163c3d0"></a>
 
 <div align="center">
 
